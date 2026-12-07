@@ -1,7 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
 :root{color-scheme:dark;--bg:#090b0f;--panel:#10141b;--line:#242b35;--gold:#d6ad57;--muted:#84909e;--white:#f4f2ec}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Manrope,Arial,sans-serif}button{font:inherit}
 .shell{min-height:100vh;background:radial-gradient(ellipse at 78% -15%,#2b2415 0,transparent 36%),var(--bg)}
